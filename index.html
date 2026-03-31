@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>속보 : 심톸 뉴스</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;700&display=swap');
+        body { font-family: 'Noto Sans KR', sans-serif; }
+    </style>
+</head>
+<body class="bg-gray-100">
+
+    <nav class="bg-[#242424] text-white p-3 sticky top-0 z-50">
+        <div class="max-w-4xl mx-auto flex justify-between items-center">
+            <h1 class="text-xl font-bold italic tracking-tighter">LTSHOW <span class="text-red-500 text-sm not-italic">뉴스</span></h1>
+            <div class="space-x-4 text-sm hidden md:block">
+                <span>정치</span><span>경제</span><span class="text-yellow-400 font-bold">연예</span><span>IT/과학</span><span>세계</span>
+            </div>
+        </div>
+    </nav>
+
+    <main class="max-w-4xl mx-auto bg-white min-h-screen shadow-lg pb-20">
+        <header class="p-6 border-b">
+            <div class="flex items-center space-x-2 mb-3">
+                <span class="bg-red-600 text-white text-[10px] px-2 py-0.5 font-bold rounded-sm">속보</span>
+                <span class="text-blue-600 font-bold text-sm">연예</span>
+            </div>
+            <h2 id="article-title" class="text-3xl font-bold leading-tight text-gray-900 mb-4">
+                [속보] 유명 토크쇼 사회자 '브라운' 결혼 발표...상대는 누구?
+            </h2>
+            <div class="flex justify-between items-center text-gray-500 text-sm">
+                <div class="flex space-x-2">
+                    <span class="font-bold text-gray-700 italic">씨알티 기자</span>
+                    <span>|</span>
+                    <span>입력 2026.04.01 09:08</span>
+                </div>
+                <div class="flex space-x-3 text-lg">
+                    <span>💬 1,213</span><span>🔗</span>
+                </div>
+            </div>
+        </header>
+
+        <article class="p-6">
+            <div class="relative mb-8">
+                <img src="https://images.unsplash.com/photo-1523050854058-8df90110c9f1?q=80&w=1000&auto=format&fit=crop" 
+                     alt="이미지" class="w-full h-auto rounded-md shadow-sm">
+                <p class="text-xs text-gray-400 mt-2">▲ 오늘 오전 깜짝 결혼 소식을 발표한 사회자의 모습. ⓒLTSHOW</p>
+                
+            </div>
+
+            <div class="content space-y-6 text-[17px] leading-relaxed text-gray-800">
+                <p class="font-bold">[LTSHOW 뉴스] 유명 사회자, 브라운이 결혼 소식을 발표하였다.</p>
+                
+                <p>1일 사회자 브라운은 대중에게 결혼 소식을 알렸다. 그 상대는 결혼식 이전까지 비공개할 것임을 언급하였으나, 업계 내의 만연하던 소식을 바탕으로 상대가 심야 토크쇼의 인간 보조 진행자인 것으로 추정되고 있다.</p>
+
+                <p id="target-text">결혼 상대로 추측되는 보조 진행자는 약 한달간 '브라운의 심야토크쇼'에서 일한 바 있으며, 방송 상의 출연은 2번 진행된 바 있다. 그간 스테이지 뒷 편에서 사회자와 보조 진행자와의 자연스러운 스킨쉽으로, 그들의 사이가 토크쇼 이전부터 이어져 왔으며 심상치 않았다는 것을 알 수 있다.<div class=""></div></p>
+
+               
+            </div>
+
+            <button onclick="revealPrank()" class="w-full py-4 bg-blue-600 text-white font-bold rounded-lg hover:bg-blue-700 transition-colors shadow-md mt-10">
+                기사 전문 보기
+            </button>
+        </article>
+    </main>
+
+    <footer class="bg-gray-200 py-10 text-center text-gray-500 text-xs">
+        <p>@CRTmoon_ All rights reserved. 본 페이지는 솔음이가 토크쇼를 갔으면 하는 목적으로 제작되었습니다.</p>
+    </footer>
+    /*
+    <script>
+        function revealPrank() {
+            // 제목 바꾸기
+            document.getElementById('article-title').innerHTML = "[기도] 토크쇼 재방문은 언젠가 현실이 된다";
+            document.getElementById('article-title').classList.add('text-red-600');
+            
+            // 본문 내용 펑!
+            const content = document.querySelector('.content');
+            content.innerHTML = `
+                <div class="text-center py-20">
+                    <h3 class="text-6xl mb-6">📺🦌</h3>
+                    <p class="text-2xl font-bold text-gray-900 mb-2">만우절 기념 사이트입니다.</p>
+                    <p class="text-gray-600">비록 내용은 없지만<br>즐거우셨길 바라며...</p>
+                    <button onclick="location.reload()" class="mt-8 text-sm text-blue-500 underline">첫 페이지로 돌아가기</button>
+                </div>
+            `;
+            
+            // 배경색 살짝 변경
+            document.body.classList.remove('bg-gray-100');
+            document.body.classList.add('bg-yellow-50');
+            
+            // 알림창 하나 띄워주는 센스
+            alert("안타깝게도 후속 기사는 없습니다.");
+        }
+    </script>
+    */
+</body>
+</html>
